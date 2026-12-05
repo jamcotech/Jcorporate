@@ -1,0 +1,11 @@
+{
+  "name": "jamco-corporate-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JAMCO Corporate Landing Page",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "dev": "npx --yes serve . -l 3000",
+    "test": "node verify.js"
+  }
+}

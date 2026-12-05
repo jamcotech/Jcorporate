@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <!-- Scalloped Seal -->
+  <path d="M80 10C87 10 91 15 98 15C105 15 110 20 115 26C120 32 124 38 124 46C124 53 128 58 128 65C128 72 124 77 124 84C124 91 120 97 115 103C110 109 105 110 98 110C91 110 87 114 80 114C73 114 69 110 62 110C55 110 50 109 45 103C40 97 36 91 36 84C36 77 32 72 32 65C32 58 36 53 36 46C36 38 40 32 45 26C50 20 55 15 62 15C69 15 73 10 80 10Z" fill="#DEB759" fill-opacity="0.22" stroke="#63482A" stroke-width="2.8" stroke-linejoin="round"/>
+  <circle cx="80" cy="62" r="34" fill="#FFFFFF" stroke="#63482A" stroke-width="2.5"/>
+  <!-- Top & Bottom Stars -->
+  <path d="M80 33L82.2 37.5L87.2 38.2L83.6 41.7L84.4 46.7L80 44.3L75.6 46.7L76.4 41.7L72.8 38.2L77.8 37.5L80 33Z" fill="#DEB759" stroke="#63482A" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M64 38L65.6 41.2L69.2 41.7L66.6 44.2L67.2 47.8L64 46.1L60.8 47.8L61.4 44.2L58.8 41.7L62.4 41.2L64 38Z" fill="#DEB759"/>
+  <path d="M96 38L97.6 41.2L101.2 41.7L98.6 44.2L99.2 47.8L96 46.1L92.8 47.8L93.4 44.2L90.8 41.7L94.4 41.2L96 38Z" fill="#DEB759"/>
+  <path d="M80 79L81.8 82.6L85.8 83.2L82.9 86L83.6 90L80 88.1L76.4 90L77.1 86L74.2 83.2L78.2 82.6L80 79Z" fill="#DEB759" stroke="#63482A" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M64 76L65.5 79L68.8 79.5L66.4 81.8L67 85.1L64 83.5L61 85.1L61.6 81.8L59.2 79.5L62.5 79L64 76Z" fill="#DEB759"/>
+  <path d="M96 76L97.5 79L100.8 79.5L98.4 81.8L99 85.1L96 83.5L93 85.1L93.6 81.8L91.2 79.5L94.5 79L96 76Z" fill="#DEB759"/>
+  <!-- Ribbon Banner -->
+  <path d="M24 51H136C138.2 51 140 52.8 140 55V69C140 71.2 138.2 73 136 73H24C21.8 73 20 71.2 20 69V55C20 52.8 21.8 51 24 51Z" fill="#63482A"/>
+  <text x="80" y="65.5" text-anchor="middle" fill="#FDFBF7" font-family="Outfit, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">BEST QUALITY</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <!-- Stopwatch behind truck -->
+  <circle cx="110" cy="46" r="22" fill="#DEB759" fill-opacity="0.22" stroke="#63482A" stroke-width="2.8"/>
+  <path d="M110 20V24M104 20H116M126 28L129 25" stroke="#63482A" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M110 34V46L119 51" stroke="#63482A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Speed Lines -->
+  <path d="M24 44H46M18 54H44M26 64H44M20 74H44" stroke="#DEB759" stroke-width="3" stroke-linecap="round"/>
+  <!-- Truck Cargo Box -->
+  <path d="M46 40H96C98.2 40 100 41.8 100 44V82H46V40Z" fill="#FFFFFF" stroke="#63482A" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M54 50H88M54 59H78" stroke="#DEB759" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Truck Cabin -->
+  <path d="M100 54H119C121 54 123 55.2 124 57L131 70C131.6 71.2 132 72.5 132 74V82H100V54Z" fill="#DEB759" fill-opacity="0.25" stroke="#63482A" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M106 60H118L123 69H106V60Z" fill="#FFFFFF" stroke="#63482A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Wheels -->
+  <circle cx="64" cy="84" r="9" fill="#FFFFFF" stroke="#63482A" stroke-width="2.8"/>
+  <circle cx="64" cy="84" r="3.5" fill="#DEB759"/>
+  <circle cx="114" cy="84" r="9" fill="#FFFFFF" stroke="#63482A" stroke-width="2.8"/>
+  <circle cx="114" cy="84" r="3.5" fill="#DEB759"/>
+  <!-- Road Line -->
+  <path d="M28 96H134" stroke="#63482A" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="18 6"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <!-- Wrench (top left) -->
+  <path d="M51 24C47 24 43.5 26.5 42 30L47.5 35.5L43.5 39.5L38 34C37.5 38 39 42 42.5 44.5C45.5 46.5 49.2 46.8 52.5 45.4L63 55.9L69 49.9L58.5 39.4C59.9 36.1 59.6 32.4 57.6 29.4C55.9 26.8 53.6 24 51 24Z" fill="#DEB759" fill-opacity="0.28" stroke="#63482A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Hammer (center diagonal) -->
+  <path d="M84 22L108 46L101 53L92 44L60 76L53 69L85 37L77 29L84 22Z" fill="#FFFFFF" stroke="#63482A" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Verified Check Circle -->
+  <circle cx="106" cy="64" r="18" fill="#DEB759" fill-opacity="0.25" stroke="#63482A" stroke-width="2.8"/>
+  <path d="M97 64L103 70L116 57" stroke="#63482A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Supporting Hand -->
+  <path d="M36 92H50L60 84C64 81 70 81 75 84L94 92H112C116 92 119 95 119 98C119 101 116 103 111 103H68L48 103H36V92Z" fill="#FFFFFF" stroke="#63482A" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M32 88H42V106H32V88Z" fill="#DEB759" stroke="#63482A" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

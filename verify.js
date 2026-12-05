@@ -1,7 +1,7 @@
 const fs = require('fs');
 const html = fs.readFileSync('index.html', 'utf8');
 
-const heroSection = html.substring(html.indexOf('<section id="home"'), html.indexOf('<!-- ================= 4. DEDICATED CLIENTS'));
+const heroSection = html.substring(html.indexOf('<section id="home"'), html.indexOf('<!-- ================= 6. CORE SERVICES MATRIX'));
 console.log('1. Clients image in Hero:', heroSection.includes('clients-group.webp'));
 
 const clientsSection = html.substring(html.indexOf('<section id="clients-section"'), html.indexOf('<!-- ================= 5. WHY CHOOSE US'));
@@ -67,7 +67,7 @@ console.log('26. Font style softened (no font-extrabold/font-black):', !hasExtra
 console.log('27. Heading CSS explicitly set to semi-bold (600):', html.includes('font-weight: 600'));
 
 // Mobile Services Redesign Checks
-const servicesSection = html.substring(html.indexOf('<section id="services"'), html.indexOf('<!-- ================= 7. B2B RFQ QUOTATION ESTIMATOR'));
+const servicesSection = html.substring(html.indexOf('<section id="services"'), html.indexOf('<!-- ================= 4. DEDICATED CLIENTS'));
 const mobileGridPresent = servicesSection.includes('grid grid-cols-2 sm:grid-cols-3 lg:hidden');
 const mobileTabButtonsCount = (servicesSection.match(/class="[^"]*\bjamco-tab-btn\b[^"]*"/g) || []).length;
 const nextPrevButtonsPresent = servicesSection.includes('nextServiceTab()') && servicesSection.includes('prevServiceTab()');
